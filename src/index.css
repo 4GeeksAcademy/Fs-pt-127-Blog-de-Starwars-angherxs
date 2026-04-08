@@ -1,0 +1,75 @@
+body {
+  background: radial-gradient(circle at top, #111 0%, #000 70%);
+  color: white;
+}
+
+/* estrellas */
+.stars {
+  position: fixed;
+  width: 100%;
+  height: 100%;
+  z-index: -1;
+}
+
+.stars::after {
+  content: "";
+  position: absolute;
+  width: 2px;
+  height: 2px;
+  background: white;
+  box-shadow:
+    100px 200px white,
+    300px 600px white,
+    500px 300px white,
+    700px 200px white,
+    900px 600px white;
+  animation: moveStars 60s linear infinite;
+}
+
+@keyframes moveStars {
+  from { transform: translateY(0); }
+  to { transform: translateY(-2000px); }
+}
+
+/* cards */
+.card {
+  background: #0b0b0b;
+  border: 1px solid #222;
+  transition: 0.4s;
+}
+
+.card:hover {
+  transform: translateY(-10px) scale(1.05);
+  box-shadow: 0 0 20px #ffe81f;
+  border: 1px solid #ffe81f;
+}
+
+/* botones */
+.btn-warning {
+  background: #ffe81f;
+  color: black;
+}
+
+.btn-warning:hover {
+  box-shadow: 0 0 15px #ffe81f;
+}
+
+/* animación */
+.fade-in {
+  animation: fadeIn 1s ease forwards;
+}
+
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(20px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+/* titulo */
+.star-title {
+  color: #ffe81f;
+  text-shadow: 0 0 10px #ffe81f;
+}
+.card:hover {
+  transform: scale(1.05);
+  box-shadow: 0 0 15px #FFE81F;
+}

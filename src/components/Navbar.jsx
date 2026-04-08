@@ -1,19 +1,29 @@
 import { Link } from "react-router-dom";
+import { FavoritesDropdown } from "./FavoritesDropdown";
 
 export const Navbar = () => {
-
 	return (
-		<nav className="navbar navbar-light bg-light">
-			<div className="container">
-				<Link to="/">
-					<span className="navbar-brand mb-0 h1">React Boilerplate</span>
-				</Link>
-				<div className="ml-auto">
-					<Link to="/demo">
-						<button className="btn btn-primary">Check the Context in action</button>
-					</Link>
-				</div>
+		<nav className="navbar px-4" style={{ background: "#000" }}>
+
+			{/* LOGO / TITULO */}
+			<Link to="/" style={{ textDecoration: "none" }}>
+				<span
+					className="navbar-brand mb-0 h1"
+					style={{
+						color: "#FFE81F",
+						fontWeight: "bold",
+						letterSpacing: "2px"
+					}}
+				>
+					⭐ STAR WARS BLOG
+				</span>
+			</Link>
+
+			{/* FAVORITOS */}
+			<div className="ml-auto">
+				<FavoritesDropdown />
 			</div>
+
 		</nav>
 	);
 };
